@@ -1,9 +1,22 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+
+
 public class Main {
+
+    public static void bubbleSort(int[] arr, int size){
+        for(int i = 0; i < size; i++) {
+            for (int j = i; j < size; j++) {
+                if (arr[i] > arr[j]) {
+                    int temp = arr[i];
+                    arr[i] = arr[j];
+                    arr[j] = temp;
+                }
+            }
+        }
+    }
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
@@ -13,17 +26,7 @@ public class Main {
         for(int i = 0; i < n; i++) {
             ar[i] = scanner.nextInt();
         }
-
-        for(int i = 0; i < n; i++){
-            for(int j = i; j < n; j++){
-                if(ar[i] > ar[j]){
-                    int temp = ar[i];
-                    ar[i] = ar[j];
-                    ar[j] = temp;
-                }
-            }
-        }
-
+        bubbleSort(ar, n);
         for(int i = 0; i < n; i++){
             System.out.print(ar[i] + " ");
         }
