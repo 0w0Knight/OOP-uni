@@ -26,7 +26,9 @@ public class Main {
         for(int i = 0; i < n; i++) {
             ar[i] = scanner.nextInt();
         }
+
         bubbleSort(ar, n);
+        
         for(int i = 0; i < n; i++){
             System.out.print(ar[i] + " ");
         }
